@@ -11,6 +11,9 @@
   "license": "ISC",
   "packageManager": "pnpm@10.14.0",
   "dependencies": {
-    "ethers": "^6.16.0"
+    "@polymarket/builder-relayer-client": "^0.0.8",
+    "@polymarket/builder-signing-sdk": "^0.0.8",
+    "ethers": "^6.16.0",
+    "viem": "^2.44.1"
   }
 }
